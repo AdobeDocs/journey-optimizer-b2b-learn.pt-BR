@@ -20,7 +20,7 @@ Saiba como criar grupos de compras em [!DNL Adobe Journey Optimizer B2B Edition]
 
 Este tutorial é para profissionais de marketing e administradores que desejam conectar as contas do Target aos participantes certos e identificar lacunas na cobertura de funções do grupo de compras.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509268/?captions=por_br&learn=on)
 
 >[!NOTE]
 >
