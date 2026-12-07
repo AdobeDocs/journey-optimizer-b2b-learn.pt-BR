@@ -41,4 +41,4 @@ No exemplo registrado, o público-alvo _Todas as contas_ contém 39 contas. Mape
 
 O grupo de exemplo tem dois tomadores de decisão, mas nenhum influenciador ou profissional. Com três funções de contribuição igual e um limite padrão de um membro por função, sua pontuação de integridade é de cerca de 33%. Adicionar outro tomador de decisão não preenche as funções ausentes. Para determinar a cobertura necessária, revise as configurações de integridade do modelo.
 
-Para obter mais informações, consulte [_Grupos de compras_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) no guia do usuário.
+Para obter mais informações, consulte [_Grupos de compras_](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) no guia do usuário.

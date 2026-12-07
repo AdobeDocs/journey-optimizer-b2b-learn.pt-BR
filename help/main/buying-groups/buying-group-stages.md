@@ -47,4 +47,4 @@ Nos exemplos da jornada, uma condição de divisão para **Luma Secure** em **Pu
 
 O exemplo de evento especifica _Luma Seguro_ e _Estágio Anterior: Percepção_, mas não mostra uma restrição de _Novo Estágio_. Ela não se limita a uma transição de percepção para intenção. Adicione somente as restrições exigidas pelo cenário e não copie uma data de demonstração expirada.
 
-Para obter mais informações, consulte [_Estágios de grupo de compra_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages) no guia do usuário.
+Para obter mais informações, consulte [_Estágios de grupo de compra_](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages) no guia do usuário.
